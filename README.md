@@ -52,14 +52,4 @@ O Jupyter Notebook `telecomx-br.ipynb` detalha os seguintes passos:
     * Exploração da relação entre churn e variáveis numéricas (dispersão, sobreposição de histogramas).
     * Análise focada em segmentos de alto risco (ex: clientes novos com alto custo mensal).
 
-## Dashboard Interativo (Streamlit)
 
- [Dashboard](https://telecomx.streamlit.app/)
- 
-O dashboard `dashboard_churn.py` permite uma exploração dinâmica dos insights gerados na EDA. Ele inclui:
-
-* Visão geral da proporção de churn.
-* Análise de churn por variáveis categóricas (seleção dinâmica).
-* Análise de churn por variáveis numéricas (seleção dinâmica, histogramas sobrepostos).
-* Gráfico de dispersão para identificar padrões de churn entre duas variáveis numéricas.
-* Seção dedicada à análise de um segmento de alto risco pré-definido (clientes novos com alto custo mensal).
